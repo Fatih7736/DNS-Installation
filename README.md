@@ -127,7 +127,7 @@ options {
                 1.1.1.1;
         };
 
-        dnssec-validation no;
+        dnssec-validation auto;
 
         listen-on-v6 { any; };
 };
