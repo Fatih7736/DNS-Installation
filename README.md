@@ -127,6 +127,7 @@ options {
                 1.1.1.1;
         };
 
+        // Aktifkan validasi DNSSEC untuk jawaban DNS hasil recursive lookup.
         dnssec-validation auto;
 
         listen-on-v6 { any; };
