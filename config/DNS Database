@@ -1,0 +1,15 @@
+;
+; BIND data file for (nama domain)
+;
+$TTL    604800
+@       IN      SOA     ns1.(nama domain). root.(nama domain). (
+                              2         ; Serial
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+;
+@       IN      NS      ns1.(nama domain).
+@       IN      A       (IP Address)
+ns1     IN      A       (IP Address)
+www     IN      A       (IP Address)
