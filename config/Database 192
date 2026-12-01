@@ -1,0 +1,14 @@
+;
+; BIND reverse data file for local (IP Address) network
+;
+$TTL    604800
+@       IN      SOA     ns1.(nama domain). root.(nama domain). (
+                              2         ; Serial
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+;
+@       IN      NS      ns1.(nama domain).
+23      IN      PTR     (nama domain).
+23      IN      PTR     www.(nama domain).
