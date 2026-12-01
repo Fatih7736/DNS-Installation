@@ -10,5 +10,5 @@ $TTL    604800
                          604800 )       ; Negative Cache TTL
 ;
 @       IN      NS      ns1.(nama domain).
-23      IN      PTR     (nama domain).
-23      IN      PTR     www.(nama domain).
+(Bagian/oktet ke-4 IP)      IN      PTR     (nama domain).
+(Bagian/oktet ke-4 IP)      IN      PTR     www.(nama domain).
