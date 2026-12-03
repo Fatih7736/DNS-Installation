@@ -14,8 +14,7 @@ pada resolver berjalan sebagaimana mestinya.
 
 ## 1. Testing Environment
 
-  Komponen           Keterangan
-  ------------------ --------------------------
+  Komponen dan Keterangan:
 -   Virtualization:     Proxmox VE
 -   Container:          Proxmox LXC
 -   Operating System:   Ubuntu / Debian
