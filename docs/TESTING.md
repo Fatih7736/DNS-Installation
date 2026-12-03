@@ -16,14 +16,14 @@ pada resolver berjalan sebagaimana mestinya.
 
   Komponen           Keterangan
   ------------------ --------------------------
-  Virtualization     Proxmox VE
-  Container          Proxmox LXC
-  Operating System   Ubuntu / Debian
-  DNS Software       BIND9
-  DNS Server IP      `192.168.10.23`
-  Domain             `fatihmahardika.xyz`
-  DNS Protocol       UDP/TCP 53
-  DNSSEC             `dnssec-validation auto`
+-   Virtualization:     Proxmox VE
+-   Container:          Proxmox LXC
+-   Operating System:   Ubuntu / Debian
+-   Software:           BIND9
+-   DNS Server IP:      `192.168.10.23`
+-   Domain:             `fatihmahardika.xyz`
+-   DNS Protocol:       UDP/TCP 53
+-   DNSSEC:             `dnssec-validation auto`
 
 ## 2. Service Status Validation
 
