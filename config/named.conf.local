@@ -1,6 +1,6 @@
 zone "(nama domain)" {
     type master;
-    file "/etc/bind/(nama database)";
+    file "/etc/bind/(nama forward zone)";
 };
 
 zone "10.168.192.in-addr.arpa" {
